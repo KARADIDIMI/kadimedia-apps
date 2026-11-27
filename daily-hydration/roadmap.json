@@ -1,22 +1,11 @@
 {
   "schemaVersion": 3,
-  "updated": "2026-11-16",
+  "updated": "2026-11-27",
   "intro": {
     "de": "Woran wir arbeiten und was als Nächstes kommt. Die Einträge sind ein Ausblick und keine Zusage.",
     "en": "What we are working on and what comes next. The entries are an outlook, not a promise."
   },
   "next": [
-    {
-      "title": {
-        "de": "Google-Drive-Abgleich zwischen Android-Geräten",
-        "en": "Google Drive sync between Android devices"
-      },
-      "category": "new",
-      "status": "inProgress",
-      "platforms": [
-        "android"
-      ]
-    },
     {
       "title": {
         "de": "Wear-OS-App: Kopplung mit dem Handy",
@@ -123,6 +112,48 @@
     }
   ],
   "releases": [
+    {
+      "platform": "ios",
+      "version": {
+        "de": "0.7 Build 11",
+        "en": "0.7 build 11"
+      },
+      "date": {
+        "de": "November 2026",
+        "en": "November 2026"
+      },
+      "status": "inProgress",
+      "entries": [
+        {
+          "title": {
+            "de": "Abgleich über Google Drive, auch zwischen iPhone und Android",
+            "en": "Sync through Google Drive, also between iPhone and Android"
+          },
+          "category": "new"
+        },
+        {
+          "title": {
+            "de": "Einstellungen (Körperdaten, Tagesziel, Gefäß, Schnellauswahl, Mengen) werden mit abgeglichen",
+            "en": "Settings (body data, daily goal, container, quick selection, amounts) are synced too"
+          },
+          "category": "new"
+        },
+        {
+          "title": {
+            "de": "Unter Konto wählst du zwischen iCloud (nur Apple-Geräte) und Google Drive",
+            "en": "Under Account you choose between iCloud (Apple devices only) and Google Drive"
+          },
+          "category": "changed"
+        },
+        {
+          "title": {
+            "de": "Datenschutzerklärung und Hilfe zum Abgleich angepasst",
+            "en": "Privacy policy and help updated for syncing"
+          },
+          "category": "changed"
+        }
+      ]
+    },
     {
       "platform": "ios",
       "version": {
@@ -344,6 +375,41 @@
             "en": "First test round"
           },
           "category": "new"
+        }
+      ]
+    },
+    {
+      "platform": "android",
+      "version": {
+        "de": "0.7 Build 34",
+        "en": "0.7 build 34"
+      },
+      "date": {
+        "de": "November 2026",
+        "en": "November 2026"
+      },
+      "status": "inProgress",
+      "entries": [
+        {
+          "title": {
+            "de": "Google-Drive-Abgleich, auch mit der iPhone-App",
+            "en": "Google Drive sync, also with the iPhone app"
+          },
+          "category": "new"
+        },
+        {
+          "title": {
+            "de": "Einstellungen (Körperdaten, Tagesziel, Gefäß, Schnellauswahl, Mengen) werden mit abgeglichen",
+            "en": "Settings (body data, daily goal, container, quick selection, amounts) are synced too"
+          },
+          "category": "new"
+        },
+        {
+          "title": {
+            "de": "Datenschutzerklärung und Hilfe zum Abgleich angepasst",
+            "en": "Privacy policy and help updated for syncing"
+          },
+          "category": "changed"
         }
       ]
     },
